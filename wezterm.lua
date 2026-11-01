@@ -10,9 +10,19 @@ config.color_scheme = "rose-pine-moon"
 config.max_fps = 120
 config.font = wezterm.font("Hack Nerd Font", { weight = "Regular" })
 
+-- background
+config.window_background_image = "/Users/arth/Downloads/neon-rain-cityscape-best-hd-4k-liquid-glass-wallpapers-for-macos-26-tahoe-and-windows-pc-reddit-and-tumblr-25-08-2025-1756153200-hd-wallpaper.png"
+
+config.window_background_image_hsb = {
+  brightness = 0.12,
+  hue = 1.0,
+  saturation = 0.8,
+}
+
 config.enable_tab_bar = true
 config.hide_tab_bar_if_only_one_tab = true
 config.window_decorations = "RESIZE"
+
 config.window_frame = {
   font = wezterm.font("Hack Nerd Font", { weight = "Bold" }),
 }
@@ -29,8 +39,8 @@ if is_windows then
 end
 
 if is_macos then
-  config.window_background_opacity = 0.8
-  config.macos_window_background_blur = 50
+  config.window_background_opacity = 0.90
+  config.macos_window_background_blur = 20
   config.font_size = 15.0
   config.window_frame.font_size = 13.0
 end
